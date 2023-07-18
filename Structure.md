@@ -18,6 +18,9 @@ Modular units responsible for specific functionalities and are designed to promo
 ## Models
 Represent the data structures and entities used in the project. Such examples are Abstract classes, Interfaces, and Structs.
 
+## Hooks
+Refer to events that are triggered in response to user interactions. These hooks allow you to capture and handle various user actions, enabling you to create interactive and responsive features within your widget. By utilizing hooks, you can listen for specific events and execute corresponding actions or functions based on user input.
+
 ## Assets
 The Assets directory contains static files such as images, fonts, HTML, CSS, JavaScript, and other resources used in the project. These files enhance the visual appeal and functionality of the application.
 
