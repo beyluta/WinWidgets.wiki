@@ -6,6 +6,7 @@ The structure of all folders and their files follow a variant of the "Service Co
 - Hooks
 - Assets
 - Resources
+- Properties
 
 ## Components
 Reusable UI elements that contribute to the overall user interface of the project.
